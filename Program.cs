@@ -12,10 +12,22 @@ builder.Services.AddOpenApi();
 
 builder.Services.AddDbContext<MyDbContext>(o => o.UseSqlServer(builder.Configuration.GetConnectionString("Main")));
 
+builder.Services.AddCors(o =>
+{
+    o.AddDefaultPolicy(c =>
+    {
+        c.AllowAnyHeader();
+        c.AllowAnyMethod();
+        c.AllowAnyOrigin();
+    });
+});
+
 var app = builder.Build();
 
 app.MapOpenApi();
 app.MapScalarApiReference();
+
+app.UseCors();
 
 app.UseAuthorization();
 
