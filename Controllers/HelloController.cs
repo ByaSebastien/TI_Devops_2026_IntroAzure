@@ -12,7 +12,7 @@ namespace TI_Devops_2026_IntroAzure.Controllers
         {
             return Ok(new
             {
-                Content = "Hello world!!!"
+                Content = "Bonjour le monde!!!"
             });
         }
     }
