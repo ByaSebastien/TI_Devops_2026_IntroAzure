@@ -1,0 +1,6 @@
+@TI_Devops_2026_IntroAzure_HostAddress = http://localhost:5270
+
+GET {{TI_Devops_2026_IntroAzure_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
